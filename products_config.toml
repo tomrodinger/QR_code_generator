@@ -1,0 +1,45 @@
+# QR Code Generator - Products Configuration
+# TOML format for easy readability
+
+[defaults]
+base_url = "http://9o.at/"
+qr_size_mm = 10
+qr_type = "L"
+qr_style = "dots"
+expected_grid_size = "any"  # Can be a number (e.g., 29) or "any"
+
+[products.RS485_Adapter]
+name = "RS485 Adapter"
+short_id = "M17"
+hardware_version = "1.2"
+url_suffix = "G000000000_kkkkkkkkkkkkkkkkkkkkk"
+url = "auto"
+qr_size_mm = 10
+project_directory = "/Users/tom/Documents/Move_the_Needle/RS485_adapter_git/"
+qr_type = "L"
+qr_style = "dots"
+expected_grid_size = 29
+
+[products.RS485_Controller]
+name = "RS485 Controller"
+short_id = "RS2"
+hardware_version = "0.5"
+url_suffix = "G000000000_kkkkkkkkkkkkkkkkkkkkk"
+url = "auto"
+qr_size_mm = 10
+project_directory = "/Users/tom/Documents/Move_the_Needle/RS485_controller_git/"
+qr_type = "L"
+qr_style = "dots"
+expected_grid_size = "any"
+
+[products.RS485_Converter]
+name = "RS485 Converter"
+short_id = "RS3"
+hardware_version = "0.5"
+url_suffix = ""
+url = "auto"
+qr_size_mm = 5.5
+project_directory = "/Users/tom/Documents/Move_the_Needle/RS485_converter_git/"
+qr_type = "Q"
+qr_style = "dots"
+expected_grid_size = "any"
